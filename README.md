@@ -1,24 +1,68 @@
-# MDacademy36 Portfolio — Hero Portrait Layout
+# Maulana — Data Analytics & AI Automation Portfolio
 
-This version positions a real portrait on the right side of the homepage hero, inspired by the provided reference. Text, role, CTA buttons, and social links remain on the left. The rest of the page includes About, Projects, Education, Professional Skills, Contact, and Footer.
+Welcome to my professional portfolio.
 
-## Add your photo
-1. Put your own photo in the `public` folder.
-2. Name it exactly `profile.jpg` (or update the image path in `app/page.js`).
-3. The photo uses `object-fit: cover` and `object-position: center top`. Adjust `.hero-portrait` in `app/globals.css` if you need to move the crop.
+I am a Data Analytics and Technology enthusiast with an academic background in Management Economics and professional experience in sales, marketing, and business operations.
 
-## Edit content
-- `app/page.js`: text, projects, education, skills, links, and email.
-- `app/globals.css`: theme, layout, photo position, and responsive styles.
+My focus is on leveraging data analytics, data science, business intelligence, and AI automation to transform complex information into meaningful insights and practical business solutions.
 
-## Run
-```bash
-npm install
-npm run dev
-```
-Then open http://localhost:3000.
+## Professional Focus
 
-## Deploy
-Upload the folder contents to GitHub and import the repository at https://vercel.com.
+- Data Analytics & Business Intelligence
+- Data Visualization & Reporting
+- Data Science & Machine Learning
+- Customer & Business Analytics
+- AI-Powered Workflow Automation
 
-Important: the `public/profile.jpg` file is a placeholder note only; add your own photo there before running or deploying.
+## Featured Projects
+
+### 01. Retail Customer Segmentation
+An RFM-based customer segmentation project designed to analyze purchasing behavior, identify valuable customer groups, and support data-driven marketing strategies.
+
+**Tools:** Python, Pandas, Power BI, Streamlit
+
+### 02. Used Car Price Prediction
+A machine learning project that predicts used car prices based on vehicle specifications, historical data, and relevant features.
+
+**Tools:** Python, Pandas, Scikit-learn, Random Forest, Streamlit
+
+### 03. Sales Performance Dashboard
+An interactive sales dashboard developed to monitor business performance, analyze sales trends, and provide actionable business insights.
+
+**Tools:** Data Visualization, Dashboard Development, Streamlit
+
+### 04. ShopNova — AI Customer Service Automation
+An AI-powered e-commerce customer service automation system designed to handle customer inquiries, FAQ responses, order tracking, support ticket creation, and human support escalation.
+
+**Tools:** n8n, Google Gemini, PostgreSQL, Gmail API
+
+## Technical Skills
+
+**Programming & Data Analysis**
+Python, SQL, Excel, Pandas, NumPy
+
+**Business Intelligence & Visualization**
+Power BI, Looker Studio, Matplotlib
+
+**Machine Learning**
+Scikit-learn, Random Forest, Predictive Modeling
+
+**AI & Automation**
+n8n, Google Gemini, Workflow Automation
+
+**Web Development & Tools**
+Next.js, React, Git, GitHub, VS Code
+
+## Portfolio Website
+
+Explore my portfolio to discover project case studies, interactive demonstrations, technical implementations, and professional background.
+
+## Contact
+
+I am open to professional opportunities, collaborations, and projects related to data analytics, business intelligence, and AI automation.
+
+---
+
+**Maulana**
+
+*Turning Data into Insights. Transforming Ideas into Solutions.*
